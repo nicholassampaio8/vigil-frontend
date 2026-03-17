@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vigil OSINT - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+<body>
+    <button onclick="logout()" class="logout">Logout</button>
+    <h1>Dashboard Vigil</h1>
+
+    <div class="form">
+        <input type="text" id="target" placeholder="Target Name">
+        <input type="text" id="notes" placeholder="Notes">
+        <button onclick="addTarget()">Add Target</button>
+        <button onclick="aiAnalyze()">AI Analyze</button>
+    </div>
+
+    <div id="aiBox"></div>
+    <ul id="list"></ul>
+    <div id="map" style="height:500px;"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
